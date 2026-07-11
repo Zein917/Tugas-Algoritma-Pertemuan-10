@@ -1,0 +1,14 @@
+C:\Users\Hype AMD\OneDrive\Dokumen\Tugas Algoritma Pertemuan 10\Tugas Algoritma Pertemuan 10\bin\Debug\net10.0\Tugas Algoritma Pertemuan 10.exe
+C:\Users\Hype AMD\OneDrive\Dokumen\Tugas Algoritma Pertemuan 10\Tugas Algoritma Pertemuan 10\bin\Debug\net10.0\Tugas Algoritma Pertemuan 10.deps.json
+C:\Users\Hype AMD\OneDrive\Dokumen\Tugas Algoritma Pertemuan 10\Tugas Algoritma Pertemuan 10\bin\Debug\net10.0\Tugas Algoritma Pertemuan 10.runtimeconfig.json
+C:\Users\Hype AMD\OneDrive\Dokumen\Tugas Algoritma Pertemuan 10\Tugas Algoritma Pertemuan 10\bin\Debug\net10.0\Tugas Algoritma Pertemuan 10.dll
+C:\Users\Hype AMD\OneDrive\Dokumen\Tugas Algoritma Pertemuan 10\Tugas Algoritma Pertemuan 10\bin\Debug\net10.0\Tugas Algoritma Pertemuan 10.pdb
+C:\Users\Hype AMD\OneDrive\Dokumen\Tugas Algoritma Pertemuan 10\Tugas Algoritma Pertemuan 10\obj\Debug\net10.0\Tugas Algoritma Pertemuan 10.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Hype AMD\OneDrive\Dokumen\Tugas Algoritma Pertemuan 10\Tugas Algoritma Pertemuan 10\obj\Debug\net10.0\Tugas Algoritma Pertemuan 10.AssemblyInfoInputs.cache
+C:\Users\Hype AMD\OneDrive\Dokumen\Tugas Algoritma Pertemuan 10\Tugas Algoritma Pertemuan 10\obj\Debug\net10.0\Tugas Algoritma Pertemuan 10.AssemblyInfo.cs
+C:\Users\Hype AMD\OneDrive\Dokumen\Tugas Algoritma Pertemuan 10\Tugas Algoritma Pertemuan 10\obj\Debug\net10.0\Tugas Algoritma Pertemuan 10.csproj.CoreCompileInputs.cache
+C:\Users\Hype AMD\OneDrive\Dokumen\Tugas Algoritma Pertemuan 10\Tugas Algoritma Pertemuan 10\obj\Debug\net10.0\Tugas Algoritma Pertemuan 10.dll
+C:\Users\Hype AMD\OneDrive\Dokumen\Tugas Algoritma Pertemuan 10\Tugas Algoritma Pertemuan 10\obj\Debug\net10.0\refint\Tugas Algoritma Pertemuan 10.dll
+C:\Users\Hype AMD\OneDrive\Dokumen\Tugas Algoritma Pertemuan 10\Tugas Algoritma Pertemuan 10\obj\Debug\net10.0\Tugas Algoritma Pertemuan 10.pdb
+C:\Users\Hype AMD\OneDrive\Dokumen\Tugas Algoritma Pertemuan 10\Tugas Algoritma Pertemuan 10\obj\Debug\net10.0\Tugas Algoritma Pertemuan 10.genruntimeconfig.cache
+C:\Users\Hype AMD\OneDrive\Dokumen\Tugas Algoritma Pertemuan 10\Tugas Algoritma Pertemuan 10\obj\Debug\net10.0\ref\Tugas Algoritma Pertemuan 10.dll
